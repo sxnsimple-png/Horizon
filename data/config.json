@@ -1,8 +1,9 @@
 {
   "ai": {
-    "provider": "GLM",
-    "model": "GLM-5.3",
+    "provider": "openai",
+    "model": "glm-5.3",
     "api_key_env": "GLM",
+    "base_url": "https://open.bigmodel.cn/api/paas/v4",
     "temperature": 0.3,
     "max_tokens": 4096,
     "throttle_sec": 0,
